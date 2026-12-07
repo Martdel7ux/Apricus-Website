@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Apricus Online School</title>
+<meta name="description" content="Book your free first lesson at Apricus Online School. WhatsApp +371 28491663 or send a message — we reply within a day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--navy-dark:#142943;--navy-light:#2d5085;--amber:#d97706;--amber-dark:#b45309;--amber-light:#f59e0b;--warm-50:#faf7f2;--warm-100:#f3ede4;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--bg-alt:var(--warm-50);--text:var(--gray-900);--text-muted:var(--gray-500);--text-body:var(--gray-700);--border:#e6e1d9;--font-sans:'Inter',-apple-system,sans-serif;--max-width:1200px;--radius:8px;--radius-lg:16px;--shadow:0 4px 12px rgba(15,23,42,.06);--shadow-lg:0 12px 32px rgba(15,23,42,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);background:#fff;color:var(--text);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--navy)}
+h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.lead{font-size:1.125rem;color:var(--text-body);line-height:1.7}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-header{text-align:center;max-width:720px;margin:0 auto 3rem}
+.section-header p{font-size:1.0625rem;color:var(--text-body);margin-top:1rem}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.875rem 0}
+.nav-container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.9375rem;font-weight:500;color:var(--text-body);position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--amber);border-radius:1px}
+.nav-cta{background:var(--amber)!important;color:#fff!important;padding:.625rem 1.25rem;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--amber-dark)!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.75rem;font-size:.9375rem;font-weight:600;border:2px solid transparent;border-radius:var(--radius);cursor:pointer;transition:all .2s;white-space:nowrap;font-family:inherit}
+.btn-primary{background:var(--amber);color:#fff;border-color:var(--amber)}
+.btn-primary:hover{background:var(--amber-dark);border-color:var(--amber-dark);transform:translateY(-1px)}
+.btn-lg{padding:1.0625rem 2rem;font-size:1rem}
+.page-header{background:var(--navy);color:#fff;padding:5rem 0 4rem;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.page-header .container{position:relative;z-index:2}
+.page-header h1{color:#fff;margin-bottom:1rem}
+.page-header .lead{color:rgba(255,255,255,.85);max-width:720px}
+.page-header .eyebrow{color:var(--amber-light)}
+.breadcrumb{font-size:.875rem;color:rgba(255,255,255,.7);margin-bottom:1rem}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:3.5rem;align-items:start}
+.methods{display:flex;flex-direction:column;gap:.875rem;margin-bottom:2rem}
+.method{display:flex;align-items:center;gap:1.25rem;padding:1.25rem 1.5rem;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);transition:all .2s}
+.method:hover{border-color:var(--navy);transform:translateX(4px);box-shadow:var(--shadow)}
+.method.primary{background:var(--navy);border-color:var(--navy)}
+.method.primary .m-label{color:var(--amber-light)}
+.method.primary .m-value{color:#fff}
+.method.primary .m-icon{background:rgba(245,158,11,.16);color:var(--amber-light)}
+.m-icon{width:44px;height:44px;border-radius:var(--radius);background:rgba(217,119,6,.1);color:var(--amber);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.m-content{display:flex;flex-direction:column;gap:2px;min-width:0}
+.m-label{font-size:.6875rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);font-weight:700}
+.m-value{font-size:1rem;font-weight:600;color:var(--navy);overflow:hidden;text-overflow:ellipsis}
+.socials{display:flex;gap:.75rem;padding-top:1.5rem;border-top:1px solid var(--border)}
+.socials a{width:44px;height:44px;border-radius:50%;background:var(--warm-100);color:var(--navy);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.socials a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+
+.form-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow)}
+.form-card .badge{display:inline-block;background:rgba(217,119,6,.1);color:var(--amber-dark);font-size:.6875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:100px;margin-bottom:1rem}
+.form-card h2{font-size:1.75rem;margin-bottom:.5rem}
+.form-card .sub{color:var(--text-body);font-size:.9375rem;margin-bottom:2rem}
+.form-group{display:flex;flex-direction:column;gap:.375rem;margin-bottom:1.25rem}
+.form-group label{font-size:.875rem;font-weight:600;color:var(--navy)}
+.form-group label .opt{font-weight:400;color:var(--text-muted)}
+.form-group input,.form-group select,.form-group textarea{padding:.875rem 1rem;border:1.5px solid var(--border);border-radius:var(--radius);font-family:inherit;font-size:.9375rem;color:var(--text);background:#fff;transition:border-color .2s,box-shadow .2s;width:100%}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(30,58,95,.1)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-fine{font-size:.8125rem;color:var(--text-muted);margin-top:1rem;text-align:center;line-height:1.55}
+
+.hours-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:960px;margin:0 auto}
+.hours-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:2rem;text-align:center;transition:all .2s}
+.hours-card:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hours-icon{width:52px;height:52px;margin:0 auto 1.125rem;background:rgba(217,119,6,.1);color:var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hours-card h3{font-size:1rem;margin-bottom:.5rem}
+.hours-time{font-size:1.125rem;font-weight:800;color:var(--navy);margin-bottom:.5rem}
+.hours-card p{font-size:.875rem;color:var(--text-muted);line-height:1.55}
+
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo{color:#fff;margin-bottom:1rem}
+.footer-brand p{font-size:.9375rem;line-height:1.7;max-width:360px}
+.footer-socials{display:flex;gap:.75rem;margin-top:1.25rem}
+.footer-socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.footer-socials a:hover{background:var(--amber)}
+.footer-col h4{color:#fff;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.625rem}
+.footer-col a{font-size:.9375rem}
+.footer-col a:hover{color:var(--amber-light)}
+.footer-bottom{padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.875rem;color:rgba(255,255,255,.5)}
+
+@media(max-width:968px){.contact-grid{grid-template-columns:1fr;gap:2.5rem}.form-row{grid-template-columns:1fr}.hours-grid{grid-template-columns:1fr}.form-card{padding:1.75rem}.footer-grid{grid-template-columns:1fr 1fr}.nav-links{gap:1.25rem}}
+@media(max-width:640px){.section{padding:3.5rem 0}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column;gap:.5rem;text-align:center}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-container">
+  <a href="index.html" class="logo">
+    <svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#d97706" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#d97706"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#1e3a5f"/></svg>
+    <span>Apricus</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programmes.html">Programmes</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="contact.html#form" class="nav-cta">Free first lesson</a></li>
+  </ul>
+</div></nav>
+
+<header class="page-header"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+  <span class="eyebrow">Book your free lesson</span>
+  <h1>One message and you're booked.</h1>
+  <p class="lead">Tell us the subject and roughly when you're free. We'll come back with a time, usually the same day. No payment details, and nothing happens automatically.</p>
+</div></header>
+
+<section class="section"><div class="container">
+  <div class="contact-grid">
+
+    <div>
+      <span class="eyebrow">Reach us directly</span>
+      <h2 style="margin-bottom:1rem">Or just message.</h2>
+      <p style="color:var(--text-body);line-height:1.7;margin-bottom:2rem">WhatsApp is fastest, and it gets you a reply from the person who'd be teaching you rather than a support desk. Email if you'd rather have it in writing.</p>
+
+      <div class="methods">
+        <a href="https://wa.me/37128491663" class="method primary">
+          <div class="m-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></div>
+          <div class="m-content"><span class="m-label">WhatsApp · Fastest</span><span class="m-value">+371 28491663</span></div>
+        </a>
+        <a href="mailto:apricus.edu.service@gmail.com" class="method">
+          <div class="m-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="m-content"><span class="m-label">Email</span><span class="m-value">apricus.edu.service@gmail.com</span></div>
+        </a>
+        <a href="tel:+37128491663" class="method">
+          <div class="m-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div class="m-content"><span class="m-label">Phone</span><span class="m-value">+371 28491663</span></div>
+        </a>
+        <div class="method">
+          <div class="m-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="m-content"><span class="m-label">Based in</span><span class="m-value">Riga, Latvia · Teaching worldwide</span></div>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/apricus_service" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="https://www.facebook.com/apricuservice/" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/37128491663" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      </div>
+    </div>
+
+    <div id="form">
+      <div class="form-card">
+        <span class="badge">Free · No payment details</span>
+        <h2>Book your first lesson</h2>
+        <p class="sub">Five fields. We'll reply with a time, usually within a few hours.</p>
+
+        <form class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" required placeholder="Jane Smith">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required placeholder="jane@example.com">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="">Choose one</option>
+                <option>English</option>
+                <option>Business English</option>
+                <option>IELTS / TOEFL preparation</option>
+                <option>Programming &amp; IT</option>
+                <option>Latvian</option>
+                <option>Russian</option>
+                <option>Spanish</option>
+                <option>German</option>
+                <option>Portuguese</option>
+                <option>Mathematics</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp <span class="opt">(optional)</span></label>
+              <input type="tel" id="whatsapp" placeholder="+371 ...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="when">When are you usually free?</label>
+            <input type="text" id="when" required placeholder="Weekday evenings, or Saturday mornings">
+          </div>
+
+          <div class="form-group">
+            <label for="goal">What are you trying to achieve? <span class="opt">(optional)</span></label>
+            <textarea id="goal" placeholder="An exam and its date, a job, a school year, a move — whatever the reason is. It helps us plan the lesson."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Book my free lesson →</button>
+          <p class="form-fine">We'll only use this to arrange your lesson. No mailing list, no follow-up calls.</p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+<section class="section section-alt"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">When you can reach us</span>
+    <h2>Hours and reply times</h2>
+    <p>Lessons themselves are scheduled around you, including outside these hours.</p>
+  </div>
+  <div class="hours-grid">
+    <div class="hours-card">
+      <div class="hours-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <h3>Office hours</h3>
+      <div class="hours-time">Mon — Sat</div>
+      <p>09:00 — 21:00 EET, Riga local time</p>
+    </div>
+    <div class="hours-card">
+      <div class="hours-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <h3>Reply time</h3>
+      <div class="hours-time">Within a day</div>
+      <p>Usually a few hours on WhatsApp, including weekends</p>
+    </div>
+    <div class="hours-card">
+      <div class="hours-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+      <h3>Lesson times</h3>
+      <div class="hours-time">Your time zone</div>
+      <p>Europe, Central Asia and the Middle East — agreed in your local time</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#f59e0b"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#2d5085"/></svg><span>Apricus</span></a>
+      <p>Online education platform offering personalized one-to-one lessons in languages, exam preparation, business English, mathematics, and programming.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/apricus_service" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="https://www.facebook.com/apricuservice/" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/37128491663" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>School</h4><ul><li><a href="about.html">About</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="team.html">Team</a></li><li><a href="career.html">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/37128491663">WhatsApp</a></li></ul></div>
+    <div class="footer-col"><h4>Get in touch</h4><ul><li>+371 28491663</li><li>apricus.edu.service@gmail.com</li><li>Riga, Latvia</li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Apricus Online School. All rights reserved.</div><div>Ad astra per aspera</div></div>
+</div></footer>
+
+<script>
+document.querySelector('.booking-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const b=e.target.querySelector('button[type="submit"]');
+  const o=b.textContent;
+  b.textContent='Sending…';b.disabled=true;
+  setTimeout(()=>{
+    b.textContent='\u2713 Sent — we\u2019ll be in touch';
+    b.style.background='#16a34a';b.style.borderColor='#16a34a';
+    e.target.reset();
+    setTimeout(()=>{b.textContent=o;b.disabled=false;b.style.background='';b.style.borderColor=''},4000);
+  },700);
+});
+</script>
+</body>
+</html>

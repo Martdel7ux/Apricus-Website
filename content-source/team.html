@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team — Apricus Online School</title>
+<meta name="description" content="Meet the teachers at Apricus Online School — five tutors across English, Latvian, Russian, Spanish, Portuguese and German.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--navy-dark:#142943;--navy-light:#2d5085;--amber:#d97706;--amber-dark:#b45309;--amber-light:#f59e0b;--warm-50:#faf7f2;--warm-100:#f3ede4;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--bg-alt:var(--warm-50);--text:var(--gray-900);--text-muted:var(--gray-500);--text-body:var(--gray-700);--border:#e6e1d9;--font-sans:'Inter',-apple-system,sans-serif;--max-width:1200px;--radius:8px;--radius-lg:16px;--shadow:0 4px 12px rgba(15,23,42,.06);--shadow-lg:0 12px 32px rgba(15,23,42,.08);--shadow-xl:0 24px 56px rgba(15,23,42,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);background:#fff;color:var(--text);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--navy)}
+h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.lead{font-size:1.125rem;color:var(--text-body);line-height:1.7}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-header{text-align:center;max-width:720px;margin:0 auto 3rem}
+.section-header p{font-size:1.0625rem;color:var(--text-body);margin-top:1rem}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.875rem 0}
+.nav-container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.9375rem;font-weight:500;color:var(--text-body);position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--amber);border-radius:1px}
+.nav-cta{background:var(--amber)!important;color:#fff!important;padding:.625rem 1.25rem;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--amber-dark)!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.75rem;font-size:.9375rem;font-weight:600;border:2px solid transparent;border-radius:var(--radius);cursor:pointer;transition:all .2s;white-space:nowrap;font-family:inherit}
+.btn-primary{background:var(--amber);color:#fff;border-color:var(--amber)}
+.btn-primary:hover{background:var(--amber-dark);border-color:var(--amber-dark);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-lg{padding:1.0625rem 2rem;font-size:1rem}
+.page-header{background:var(--navy);color:#fff;padding:5rem 0 4rem;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.page-header .container{position:relative;z-index:2}
+.page-header h1{color:#fff;margin-bottom:1rem}
+.page-header .lead{color:rgba(255,255,255,.85);max-width:720px}
+.page-header .eyebrow{color:var(--amber-light)}
+.breadcrumb{font-size:.875rem;color:rgba(255,255,255,.7);margin-bottom:1rem}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+.ph{background:linear-gradient(135deg,var(--warm-100),#e5dccc);display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:.8125rem;text-align:center;position:relative;overflow:hidden}
+.ph::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 10px,rgba(30,58,95,.035) 10px,rgba(30,58,95,.035) 20px)}
+.ph i{position:relative;z-index:2;font-style:normal;background:#fff;padding:.35rem .7rem;border-radius:6px;border:1px dashed var(--border);font-size:.7rem;line-height:1.4}
+
+/* TEAM GRID */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.tcard{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:all .25s;display:flex;flex-direction:column}
+.tcard:hover{border-color:var(--navy);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tcard .photo{aspect-ratio:1/1}
+.tcard .photo .ph{width:100%;height:100%}
+.tcard .body{padding:1.5rem;flex:1;display:flex;flex-direction:column}
+.tname{font-size:1.1875rem;font-weight:700;color:var(--navy);margin-bottom:.25rem}
+.trole{font-size:.875rem;color:var(--amber-dark);font-weight:600;margin-bottom:.875rem}
+.tlangs{display:flex;flex-wrap:wrap;gap:.375rem;margin-bottom:1rem}
+.tlang{font-size:.6875rem;font-weight:600;letter-spacing:.04em;color:var(--navy);background:var(--warm-100);padding:3px 9px;border-radius:100px}
+.tquote{font-size:.9375rem;color:var(--text-body);line-height:1.65;padding-left:1rem;border-left:3px solid var(--amber);flex:1}
+
+/* FEATURED FOUNDER CARD */
+.tcard.featured{grid-column:span 2;flex-direction:row;background:var(--navy);border-color:var(--navy)}
+.tcard.featured:hover{border-color:var(--amber)}
+.tcard.featured .photo{aspect-ratio:auto;width:44%;flex-shrink:0}
+.tcard.featured .body{padding:2.25rem}
+.tcard.featured .tname{color:#fff;font-size:1.5rem}
+.tcard.featured .trole{color:var(--amber-light)}
+.tcard.featured .tlang{background:rgba(255,255,255,.1);color:var(--amber-light)}
+.tcard.featured .tquote{color:rgba(255,255,255,.88);border-left-color:var(--amber);font-size:1rem}
+.tcard.featured .tmeta{margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.15);display:flex;gap:1.75rem}
+.tmeta div span{display:block;font-size:1.125rem;font-weight:800;color:#fff;line-height:1}
+.tmeta div small{font-size:.75rem;color:rgba(255,255,255,.6)}
+
+/* HIRING */
+.hiring{background:var(--navy);color:#fff;padding:5rem 0;position:relative;overflow:hidden}
+.hiring::before{content:'';position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(245,158,11,.16),transparent 62%)}
+.hiring .container{position:relative;z-index:2}
+.hiring-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:center}
+.hiring h2{color:#fff;margin-bottom:1rem}
+.hiring p{color:rgba(255,255,255,.85);line-height:1.7;margin-bottom:1rem}
+.hiring .eyebrow{color:var(--amber-light)}
+.subj-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.625rem}
+.subj-list li{display:grid;grid-template-columns:22px 1fr;gap:.625rem;align-items:center;font-size:.9375rem;color:rgba(255,255,255,.9);padding:.5rem 0}
+.subj-list li::before{content:'';width:17px;height:17px;background:var(--amber-light);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") no-repeat center/contain}
+
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo{color:#fff;margin-bottom:1rem}
+.footer-brand p{font-size:.9375rem;line-height:1.7;max-width:360px}
+.footer-socials{display:flex;gap:.75rem;margin-top:1.25rem}
+.footer-socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.footer-socials a:hover{background:var(--amber)}
+.footer-col h4{color:#fff;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.625rem}
+.footer-col a{font-size:.9375rem}
+.footer-col a:hover{color:var(--amber-light)}
+.footer-bottom{padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.875rem;color:rgba(255,255,255,.5)}
+
+@media(max-width:968px){
+.team-grid{grid-template-columns:repeat(2,1fr)}
+.tcard.featured{grid-column:span 2;flex-direction:column}
+.tcard.featured .photo{width:100%;aspect-ratio:16/10}
+.hiring-grid{grid-template-columns:1fr;gap:2.5rem}
+.footer-grid{grid-template-columns:1fr 1fr}
+.nav-links{gap:1.125rem}
+}
+@media(max-width:640px){
+.section{padding:3.5rem 0}
+.team-grid,.tcard.featured{grid-template-columns:1fr}
+.tcard.featured{grid-column:span 1}
+.subj-list{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:.5rem;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-container">
+  <a href="index.html" class="logo">
+    <svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#d97706" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#d97706"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#1e3a5f"/></svg>
+    <span>Apricus</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programmes.html">Programmes</a></li>
+    <li><a href="team.html" class="active">Team</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Free first lesson</a></li>
+  </ul>
+</div></nav>
+
+<header class="page-header"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Team</div>
+  <span class="eyebrow">The team</span>
+  <h1>The people who'll actually be teaching you.</h1>
+  <p class="lead">Five teachers between them covering English, Latvian, Russian, Spanish, Portuguese and German — and between them speaking rather more than that. Each of them wrote their own introduction below.</p>
+</div></header>
+
+<section class="section"><div class="container">
+  <div class="team-grid">
+
+    <!-- FOUNDER -->
+    <article class="tcard featured">
+      <div class="photo"><div class="ph"><i>📷 images/team-elyor.jpg<br>800×900px</i></div></div>
+      <div class="body">
+        <div class="tname">Elyor Turdialiev</div>
+        <div class="trole">Founder &amp; Senior English teacher</div>
+        <div class="tlangs"><span class="tlang">Russian</span><span class="tlang">English</span><span class="tlang">Latvian</span></div>
+        <p class="tquote">"At Apricus, we teach students to be themselves and guide them toward the right way of learning. We never force — we inspire, broaden perspectives, and reveal the true value of education."</p>
+        <div class="tmeta">
+          <div><span>10 years</span><small>Teaching</small></div>
+          <div><span>2022</span><small>Founded Apricus</small></div>
+          <div><span>IELTS · TOEFL</span><small>Exam preparation</small></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- JANA -->
+    <article class="tcard">
+      <div class="photo"><div class="ph"><i>📷 images/team-jana.jpg<br>600×600px</i></div></div>
+      <div class="body">
+        <div class="tname">Jana Grjaznova</div>
+        <div class="trole">English &amp; Latvian teacher</div>
+        <div class="tlangs"><span class="tlang">Latvian</span><span class="tlang">Russian</span><span class="tlang">English</span></div>
+        <p class="tquote">"In my lessons I always try to understand my students — how they are feeling, their way of thinking. I encourage students to believe in themselves no matter what. I touch the future. I teach."</p>
+      </div>
+    </article>
+
+    <!-- THOMAS -->
+    <article class="tcard">
+      <div class="photo"><div class="ph"><i>📷 images/team-thomas.jpg<br>600×600px</i></div></div>
+      <div class="body">
+        <div class="tname">Thomas Fernandes Araujo</div>
+        <div class="trole">Portuguese &amp; Spanish teacher</div>
+        <div class="tlangs"><span class="tlang">English</span><span class="tlang">Portuguese</span><span class="tlang">Spanish</span></div>
+        <p class="tquote">"I'm from Brazil, currently living in Latvia. I teach Portuguese and Spanish in English."</p>
+      </div>
+    </article>
+
+    <!-- KHUMOYOR -->
+    <article class="tcard">
+      <div class="photo"><div class="ph"><i>📷 images/team-khumoyor.jpg<br>600×600px</i></div></div>
+      <div class="body">
+        <div class="tname">Khumoyor Akhmadjonov</div>
+        <div class="trole">English teacher</div>
+        <div class="tlangs"><span class="tlang">English</span><span class="tlang">Russian</span></div>
+        <p class="tquote">"Grow stronger in mind, language, and character — every single day."</p>
+      </div>
+    </article>
+
+    <!-- SHUKRIYA -->
+    <article class="tcard">
+      <div class="photo"><div class="ph"><i>📷 images/team-shukriya.jpg<br>600×600px</i></div></div>
+      <div class="body">
+        <div class="tname">Shukriya Abdul Samad</div>
+        <div class="trole">German &amp; Russian teacher</div>
+        <div class="tlangs"><span class="tlang">German</span><span class="tlang">Russian</span><span class="tlang">English</span></div>
+        <p class="tquote">„Wer fremde Sprachen nicht kennt, weiß nichts von seiner eigenen." — Whoever knows no foreign language knows nothing of their own.</p>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<!-- HIRING -->
+<section class="hiring"><div class="container">
+  <div class="hiring-grid">
+    <div>
+      <span class="eyebrow">Careers at Apricus</span>
+      <h2>Teachers here aren't staff. They're partners.</h2>
+      <p>We're building a group of teachers who don't just deliver a subject — they shape how a student thinks about learning. Freedom to teach creatively rather than mechanically, students who actually want to be there, and colleagues who take the work seriously.</p>
+      <p>Experience matters. Mindset matters more.</p>
+      <a href="career.html" class="btn btn-primary" style="margin-top:.75rem">See open positions →</a>
+    </div>
+    <div>
+      <ul class="subj-list">
+        <li>Physics</li>
+        <li>Chemistry</li>
+        <li>English</li>
+        <li>Japanese</li>
+        <li>Other foreign languages</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section section-alt" style="text-align:center"><div class="container">
+  <h2>Want to meet one of them?</h2>
+  <p class="lead" style="max-width:600px;margin:1rem auto 2rem">Your first lesson is free — a full hour with the teacher who'd be taking you on. Tell us the subject and we'll match you.</p>
+  <a href="contact.html" class="btn btn-primary btn-lg">Book your free lesson →</a>
+</div></section>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#f59e0b"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#2d5085"/></svg><span>Apricus</span></a>
+      <p>Online education platform offering personalized one-to-one lessons in languages, exam preparation, business English, mathematics, and programming.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/apricus_service" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="https://www.facebook.com/apricuservice/" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/37128491663" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>School</h4><ul><li><a href="about.html">About</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="team.html">Team</a></li><li><a href="career.html">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/37128491663">WhatsApp</a></li></ul></div>
+    <div class="footer-col"><h4>Get in touch</h4><ul><li>+371 28491663</li><li>apricus.edu.service@gmail.com</li><li>Riga, Latvia</li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Apricus Online School. All rights reserved.</div><div>Ad astra per aspera</div></div>
+</div></footer>
+
+</body>
+</html>

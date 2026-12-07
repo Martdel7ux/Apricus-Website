@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers — Apricus Online School</title>
+<meta name="description" content="Teaching positions at Apricus Online School. We're looking for teachers in Physics, Chemistry, English, Japanese and other foreign languages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--navy-dark:#142943;--navy-light:#2d5085;--amber:#d97706;--amber-dark:#b45309;--amber-light:#f59e0b;--warm-50:#faf7f2;--warm-100:#f3ede4;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--bg-alt:var(--warm-50);--text:var(--gray-900);--text-muted:var(--gray-500);--text-body:var(--gray-700);--border:#e6e1d9;--font-sans:'Inter',-apple-system,sans-serif;--max-width:1200px;--radius:8px;--radius-lg:16px;--shadow:0 4px 12px rgba(15,23,42,.06);--shadow-lg:0 12px 32px rgba(15,23,42,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);background:#fff;color:var(--text);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--navy)}
+h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.lead{font-size:1.125rem;color:var(--text-body);line-height:1.7}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-header{text-align:center;max-width:720px;margin:0 auto 3rem}
+.section-header p{font-size:1.0625rem;color:var(--text-body);margin-top:1rem}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.875rem 0}
+.nav-container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.9375rem;font-weight:500;color:var(--text-body);position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--amber);border-radius:1px}
+.nav-cta{background:var(--amber)!important;color:#fff!important;padding:.625rem 1.25rem;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--amber-dark)!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.75rem;font-size:.9375rem;font-weight:600;border:2px solid transparent;border-radius:var(--radius);cursor:pointer;transition:all .2s;white-space:nowrap;font-family:inherit}
+.btn-primary{background:var(--amber);color:#fff;border-color:var(--amber)}
+.btn-primary:hover{background:var(--amber-dark);border-color:var(--amber-dark);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-lg{padding:1.0625rem 2rem;font-size:1rem}
+.page-header{background:var(--navy);color:#fff;padding:5rem 0 4rem;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.page-header .container{position:relative;z-index:2}
+.page-header h1{color:#fff;margin-bottom:1rem}
+.page-header .lead{color:rgba(255,255,255,.85);max-width:720px}
+.page-header .eyebrow{color:var(--amber-light)}
+.breadcrumb{font-size:.875rem;color:rgba(255,255,255,.7);margin-bottom:1rem}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+
+/* OPEN ROLES */
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.role{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:1.75rem;transition:all .25s;display:flex;flex-direction:column;gap:.5rem}
+.role:hover{border-color:var(--navy);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.role.wide{grid-column:span 3;background:var(--warm-50)}
+.role h3{font-size:1.25rem}
+.role .tag{font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.role p{font-size:.9375rem;color:var(--text-body);line-height:1.6}
+
+/* LOOKING FOR */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.checklist{list-style:none}
+.checklist li{padding:.875rem 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:26px 1fr;gap:.75rem;align-items:start;font-size:.9375rem;line-height:1.6;color:var(--text-body)}
+.checklist li:last-child{border-bottom:none}
+.checklist li::before{content:'';width:19px;height:19px;background:var(--amber);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") no-repeat center/contain;margin-top:2px}
+.col-title{font-size:.8125rem;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);font-weight:700;margin-bottom:1rem}
+.pullquote{background:var(--navy);color:#fff;border-radius:var(--radius-lg);padding:2.5rem 3rem;text-align:center;max-width:840px;margin:3.5rem auto 0;position:relative;overflow:hidden}
+.pullquote::before{content:'';position:absolute;top:-60%;right:-10%;width:420px;height:420px;background:radial-gradient(circle,rgba(245,158,11,.16),transparent 60%)}
+.pullquote p{position:relative;z-index:2;font-size:1.375rem;font-weight:600;line-height:1.45;color:#fff;letter-spacing:-.01em}
+
+/* APPLY */
+.apply{max-width:760px;margin:0 auto}
+.apply-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:2.5rem}
+.astep{text-align:center}
+.anum{width:38px;height:38px;margin:0 auto .875rem;background:var(--amber);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9375rem}
+.astep h4{font-size:1rem;margin-bottom:.375rem}
+.astep p{font-size:.875rem;color:var(--text-body);line-height:1.6}
+.apply-box{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;text-align:center;box-shadow:var(--shadow)}
+.apply-box .email{font-size:1.25rem;font-weight:700;color:var(--navy);margin:.5rem 0 1.5rem;word-break:break-all}
+.apply-box p{color:var(--text-body);font-size:.9375rem;line-height:1.65}
+
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo{color:#fff;margin-bottom:1rem}
+.footer-brand p{font-size:.9375rem;line-height:1.7;max-width:360px}
+.footer-socials{display:flex;gap:.75rem;margin-top:1.25rem}
+.footer-socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.footer-socials a:hover{background:var(--amber)}
+.footer-col h4{color:#fff;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.625rem}
+.footer-col a{font-size:.9375rem}
+.footer-col a:hover{color:var(--amber-light)}
+.footer-bottom{padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.875rem;color:rgba(255,255,255,.5)}
+
+@media(max-width:968px){
+.roles{grid-template-columns:repeat(2,1fr)}
+.role.wide{grid-column:span 2}
+.two-col{grid-template-columns:1fr;gap:2.5rem}
+.apply-steps{grid-template-columns:1fr;gap:2rem}
+.footer-grid{grid-template-columns:1fr 1fr}
+.nav-links{gap:1.125rem}
+}
+@media(max-width:640px){
+.section{padding:3.5rem 0}
+.roles{grid-template-columns:1fr}
+.role.wide{grid-column:span 1}
+.pullquote{padding:2rem 1.5rem}
+.pullquote p{font-size:1.125rem}
+.apply-box{padding:1.75rem}
+.footer-grid{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:.5rem;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-container">
+  <a href="index.html" class="logo">
+    <svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#d97706" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#d97706"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#1e3a5f"/></svg>
+    <span>Apricus</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programmes.html">Programmes</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Free first lesson</a></li>
+  </ul>
+</div></nav>
+
+<header class="page-header"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="team.html">Team</a> / Careers</div>
+  <span class="eyebrow">Careers at Apricus</span>
+  <h1>Inspire. Grow.<br>Make education matter.</h1>
+  <p class="lead">Great education starts with great teachers. We're building a group of educators who don't just teach subjects — they shape mindsets, build confidence, and open doors.</p>
+</div></header>
+
+<!-- OPEN ROLES -->
+<section class="section"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">Open positions</span>
+    <h2>What we're hiring for</h2>
+    <p>All positions are online and one-to-one, with flexible hours agreed around your availability.</p>
+  </div>
+  <div class="roles">
+    <div class="role"><span class="tag">Sciences</span><h3>Physics</h3><p>School-level and exam preparation. A new subject for us — you'd be shaping how it's taught here.</p></div>
+    <div class="role"><span class="tag">Sciences</span><h3>Chemistry</h3><p>School-level and exam preparation. Also new, also open to being built properly from the start.</p></div>
+    <div class="role"><span class="tag">Languages</span><h3>English</h3><p>Our largest programme. School support, IELTS and TOEFL preparation, business and conversational English.</p></div>
+    <div class="role"><span class="tag">Languages</span><h3>Japanese</h3><p>Beginner and intermediate. Currently unmet demand from students who've asked.</p></div>
+    <div class="role wide"><span class="tag">Open application</span><h3>Other foreign languages</h3><p>If you teach a language we don't yet offer and there's a case for it, write to us anyway. Several of our current programmes exist because a teacher suggested them.</p></div>
+  </div>
+</div></section>
+
+<!-- WHO / WHY -->
+<section class="section section-alt"><div class="container">
+  <div class="two-col">
+    <div>
+      <div class="col-title">Who we're looking for</div>
+      <h2 style="font-size:1.75rem;margin-bottom:1.5rem">Teachers who care first.</h2>
+      <ul class="checklist">
+        <li><div>Genuinely care about students and their progress</div></li>
+        <li><div>Can explain a complex idea in a clear, human way</div></li>
+        <li><div>Inspire rather than force</div></li>
+        <li><div>Value curiosity, critical thinking and growth</div></li>
+        <li><div>Are open to modern methods and to continuing to learn</div></li>
+      </ul>
+      <p style="margin-top:1.5rem;color:var(--text-body);font-size:.9375rem"><strong style="color:var(--navy)">Experience is important — but mindset matters even more.</strong></p>
+    </div>
+    <div>
+      <div class="col-title">Why join</div>
+      <h2 style="font-size:1.75rem;margin-bottom:1.5rem">What you get in return.</h2>
+      <ul class="checklist">
+        <li><div>A respectful, supportive, growth-oriented environment</div></li>
+        <li><div>Motivated students who want to be there</div></li>
+        <li><div>Freedom to teach creatively, not mechanically</div></li>
+        <li><div>Opportunities for professional development</div></li>
+        <li><div>A school that values education, not just lessons delivered</div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pullquote">
+    <p>At Apricus, teachers are not "just staff" — they are partners in building something meaningful.</p>
+  </div>
+</div></section>
+
+<!-- APPLY -->
+<section class="section"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">Applying</span>
+    <h2>Ready to join us?</h2>
+    <p>No form, no portal, no application tracking system. An email reaches a person.</p>
+  </div>
+
+  <div class="apply">
+    <div class="apply-steps">
+      <div class="astep"><div class="anum">1</div><h4>Send your CV</h4><p>Plus a short introduction — who you are, what you teach, and why teaching matters to you.</p></div>
+      <div class="astep"><div class="anum">2</div><h4>We reply</h4><p>Within a week. If it's not a fit we'll say so rather than leave you waiting.</p></div>
+      <div class="astep"><div class="anum">3</div><h4>A conversation</h4><p>A call about how you teach, and usually a short demo lesson so we can see it rather than discuss it.</p></div>
+    </div>
+
+    <div class="apply-box">
+      <p>Send your CV and introduction to</p>
+      <div class="email">apricus.edu.service@gmail.com</div>
+      <a href="mailto:apricus.edu.service@gmail.com?subject=Teaching%20application" class="btn btn-primary btn-lg">Apply by email →</a>
+      <p style="margin-top:1.25rem;font-size:.875rem;color:var(--text-muted)">If you believe education should inspire, empower and expand horizons, we'd like to hear from you.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#f59e0b"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#2d5085"/></svg><span>Apricus</span></a>
+      <p>Online education platform offering personalized one-to-one lessons in languages, exam preparation, business English, mathematics, and programming.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/apricus_service" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="https://www.facebook.com/apricuservice/" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/37128491663" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>School</h4><ul><li><a href="about.html">About</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="team.html">Team</a></li><li><a href="career.html">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/37128491663">WhatsApp</a></li></ul></div>
+    <div class="footer-col"><h4>Get in touch</h4><ul><li>+371 28491663</li><li>apricus.edu.service@gmail.com</li><li>Riga, Latvia</li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Apricus Online School. All rights reserved.</div><div>Ad astra per aspera</div></div>
+</div></footer>
+
+</body>
+</html>

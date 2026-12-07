@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — Apricus Online School</title>
+<meta name="description" content="Answers about the free first lesson, how lessons run, payment, scheduling and what you need to get started at Apricus Online School.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--navy-dark:#142943;--navy-light:#2d5085;--amber:#d97706;--amber-dark:#b45309;--amber-light:#f59e0b;--warm-50:#faf7f2;--warm-100:#f3ede4;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--bg-alt:var(--warm-50);--text:var(--gray-900);--text-muted:var(--gray-500);--text-body:var(--gray-700);--border:#e6e1d9;--font-sans:'Inter',-apple-system,sans-serif;--max-width:1200px;--radius:8px;--radius-lg:16px;--shadow:0 4px 12px rgba(15,23,42,.06);--shadow-lg:0 12px 32px rgba(15,23,42,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);background:#fff;color:var(--text);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--navy)}
+h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.lead{font-size:1.125rem;color:var(--text-body);line-height:1.7}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section-alt{background:var(--bg-alt)}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.875rem 0}
+.nav-container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.9375rem;font-weight:500;color:var(--text-body);position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--amber);border-radius:1px}
+.nav-cta{background:var(--amber)!important;color:#fff!important;padding:.625rem 1.25rem;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--amber-dark)!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.75rem;font-size:.9375rem;font-weight:600;border:2px solid transparent;border-radius:var(--radius);cursor:pointer;transition:all .2s;white-space:nowrap;font-family:inherit}
+.btn-primary{background:var(--amber);color:#fff;border-color:var(--amber)}
+.btn-primary:hover{background:var(--amber-dark);border-color:var(--amber-dark);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-lg{padding:1.0625rem 2rem;font-size:1rem}
+.page-header{background:var(--navy);color:#fff;padding:5rem 0 4rem;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.page-header .container{position:relative;z-index:2}
+.page-header h1{color:#fff;margin-bottom:1rem}
+.page-header .lead{color:rgba(255,255,255,.85);max-width:720px}
+.page-header .eyebrow{color:var(--amber-light)}
+.breadcrumb{font-size:.875rem;color:rgba(255,255,255,.7);margin-bottom:1rem}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+
+.faq-layout{display:grid;grid-template-columns:240px 1fr;gap:4rem;align-items:start}
+.faq-cats{position:sticky;top:90px}
+.faq-cats h3{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);margin-bottom:1rem}
+.cat-link{display:block;padding:.75rem 1rem;border-radius:var(--radius);color:var(--text-body);font-size:.9375rem;margin-bottom:.25rem;transition:all .2s;border-left:3px solid transparent}
+.cat-link:hover{background:var(--warm-50);color:var(--navy)}
+.cat-link.active{background:var(--warm-50);color:var(--navy);border-left-color:var(--amber);font-weight:600}
+.faq-cat{margin-bottom:4rem;scroll-margin-top:120px}
+.faq-cat:last-child{margin-bottom:0}
+.faq-cat-title{font-size:1.5rem;margin-bottom:1.5rem;padding-bottom:.75rem;border-bottom:2px solid var(--amber)}
+.faq-item{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;transition:all .2s}
+.faq-item:hover{border-color:#d5cec2}
+.faq-item.open{border-color:var(--navy);box-shadow:var(--shadow)}
+.faq-q{width:100%;background:none;border:none;padding:1.25rem 1.5rem;text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;font-size:1rem;font-weight:600;color:var(--navy)}
+.faq-icon{width:28px;height:28px;border-radius:50%;background:var(--warm-100);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--navy);font-size:1.125rem;line-height:1;transition:all .3s}
+.faq-item.open .faq-icon{background:var(--amber);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s}
+.faq-item.open .faq-a{max-height:600px}
+.faq-a-in{padding:0 1.5rem 1.25rem;color:var(--text-body);line-height:1.65;font-size:.9375rem}
+.faq-a-in p:not(:last-child){margin-bottom:.75rem}
+.faq-a-in ul{margin:.5rem 0 0 1.25rem}
+.faq-a-in ul li{padding:.25rem 0}
+.faq-a-in strong{color:var(--navy)}
+.faq-a-in a{color:var(--amber-dark);text-decoration:underline}
+
+.cta{background:linear-gradient(135deg,var(--navy),var(--navy-dark));color:#fff;padding:5rem 0;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;top:-50%;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.cta-content{position:relative;z-index:2;max-width:700px;margin:0 auto}
+.cta h2{color:#fff;margin-bottom:1rem}
+.cta p{font-size:1.125rem;color:rgba(255,255,255,.85);margin-bottom:2rem}
+.cta .fine{font-size:.875rem;color:rgba(255,255,255,.55);margin-top:1.25rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.cta .btn-outline{color:#fff;border-color:#fff}
+.cta .btn-outline:hover{background:#fff;color:var(--navy)}
+
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo{color:#fff;margin-bottom:1rem}
+.footer-brand p{font-size:.9375rem;line-height:1.7;max-width:360px}
+.footer-socials{display:flex;gap:.75rem;margin-top:1.25rem}
+.footer-socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.footer-socials a:hover{background:var(--amber)}
+.footer-col h4{color:#fff;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.625rem}
+.footer-col a{font-size:.9375rem}
+.footer-col a:hover{color:var(--amber-light)}
+.footer-bottom{padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.875rem;color:rgba(255,255,255,.5)}
+
+@media(max-width:968px){
+.faq-layout{grid-template-columns:1fr;gap:2rem}
+.faq-cats{position:static;display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.5rem}
+.faq-cats h3{display:none}
+.cat-link{white-space:nowrap;padding:.5rem 1rem;border-left:none;border:1.5px solid var(--border);border-radius:100px}
+.cat-link.active{border-color:var(--navy);border-left:1.5px solid var(--navy);background:var(--navy);color:#fff}
+.footer-grid{grid-template-columns:1fr 1fr}
+.nav-links{gap:1.25rem}
+}
+@media(max-width:640px){.section{padding:3.5rem 0}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column;gap:.5rem;text-align:center}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-container">
+  <a href="index.html" class="logo">
+    <svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#d97706" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#d97706"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#1e3a5f"/></svg>
+    <span>Apricus</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programmes.html">Programmes</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="faq.html" class="active">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Free first lesson</a></li>
+  </ul>
+</div></nav>
+
+<header class="page-header"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / FAQ</div>
+  <span class="eyebrow">Questions, answered honestly</span>
+  <h1>The things people actually ask.</h1>
+  <p class="lead">Including the awkward ones — whether the free lesson has a catch, what happens if you want to stop, and what we do when a tutor isn't the right fit.</p>
+</div></header>
+
+<section class="section"><div class="container">
+  <div class="faq-layout">
+
+    <aside class="faq-cats">
+      <h3>Categories</h3>
+      <a href="#start" class="cat-link active">Getting started</a>
+      <a href="#lessons" class="cat-link">Lessons &amp; format</a>
+      <a href="#payment" class="cat-link">Payment</a>
+      <a href="#practical" class="cat-link">Practical</a>
+    </aside>
+
+    <div>
+
+      <!-- GETTING STARTED -->
+      <div class="faq-cat" id="start">
+        <h2 class="faq-cat-title">Getting started</h2>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Is the first lesson really free? What's the catch?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>There isn't one. We don't ask for card details, you're not enrolled in anything, and we won't call you afterwards to push a plan.</p>
+            <p>The reason it's free is self-interested: teaching someone for an hour tells us far more about whether we can help them than any consultation call would, and it tells you far more about us. Most people who go on to book do so because of that hour, not because of anything on this website.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>How do I book it?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Message us on <strong>WhatsApp at +371 28491663</strong>, email <strong>apricus.edu.service@gmail.com</strong>, or use the form on the contact page. Tell us the subject and roughly when you're free.</p>
+            <p>We reply within a day, usually much faster on WhatsApp.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Do I need to know my level first?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>No — working that out is the first part of the free lesson. It's a conversation and a couple of tasks, not a test, and there's nothing to prepare.</p>
+            <p>If you have a recent exam score or a school report, bring it. If you don't, it makes no difference.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What ages do you teach?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>From around <strong>ten years old through to adults</strong>. Younger students mostly come for English, Latvian or Mathematics. Adults come for exam preparation, Business English, or a language they need for work or relocation.</p>
+            <p>For students under 18 we'll usually want a parent on the first message, and we're happy to report progress to them.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What if I don't know which programme I need?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>That's the most common starting point. Say what you're trying to achieve — a score, a job, a school year, a move — and we'll suggest the route. Sometimes that means telling you a different programme than the one you asked about, and occasionally that we're not the right people at all.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- LESSONS -->
+      <div class="faq-cat" id="lessons">
+        <h2 class="faq-cat-title">Lessons &amp; format</h2>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>How long is a lesson?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p><strong>Sixty minutes</strong> as standard. Younger students sometimes do better at 45, and intensive exam preparation sometimes runs to 90. We'll suggest what suits rather than defaulting.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Are lessons really always one-to-one?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Yes, with one deliberate exception: the <strong>Online Speaking Club</strong>, which is group-based on purpose, because practising conversation needs more than one person. Groups there are kept small.</p>
+            <p>Everything else is you and your tutor.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What platform do you use?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p><strong>Zoom or Google Meet</strong> — whichever you already have. We send the link before each lesson. Materials and homework go through shared documents and WhatsApp.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>How often should I have lessons?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Most students make steady progress on <strong>two or three a week</strong>. Exam candidates with a near date often go to four or five. School-term support is usually one or two.</p>
+            <p>Your tutor will recommend a rhythm based on your deadline. Fewer than one a week rarely works — too much gets lost between sessions.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What if I need to reschedule?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Give us <strong>twelve hours' notice</strong> and we'll move it to another slot at no cost. We'd rather you came prepared than came on time.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Can I change teacher if it isn't working?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Yes, and you don't need to justify it. Fit between tutor and student matters enormously and it isn't always there. Just say so — no awkward conversation required.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- PAYMENT -->
+      <div class="faq-cat" id="payment">
+        <h2 class="faq-cat-title">Payment</h2>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>When do I actually pay anything?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Only after the free lesson, and only once you've seen the written plan and agreed to it. Monthly plans are paid at the start of each month; single lessons are paid per lesson.</p>
+            <p>Full prices are on the <a href="programmes.html">programmes page</a>.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>How do I pay?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p><strong>Bank transfer</strong> — Swedbank and other EU banks, or international transfer for students outside the EU. You get a proper invoice every time, and it can be addressed to you, a parent, or an employer.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Will anything renew automatically?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>No. There's no contract, no stored card, and nothing that continues unless you decide it should. If you want to stop, you stop — no notice period and no conversation about it.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Are there any discounts?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p><strong>10% off for siblings</strong> studying at the same time. There's also a referral discount if you introduce someone who books — ask us and we'll apply it.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- PRACTICAL -->
+      <div class="faq-cat" id="practical">
+        <h2 class="faq-cat-title">Practical</h2>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What do I need to get started?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Three things:</p>
+            <ul>
+              <li>A computer, tablet or phone with a camera and microphone</li>
+              <li>A reasonably stable internet connection</li>
+              <li>Somewhere quiet enough to talk</li>
+            </ul>
+            <p>Nothing to buy, no textbook required upfront.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Do you teach across time zones?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Yes. We're based in Riga (EET, UTC+2) and currently teach students across Europe, Central Asia and the Middle East. Lesson times are agreed in <strong>your</strong> local time so nobody miscounts.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Which language are lessons taught in?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p><strong>English, Russian or Latvian</strong>, depending on what you're comfortable with and what you're studying. For beginner language courses we'll usually explain in a language you already know and move across as you improve.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>What happens during school holidays?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>Your choice. Some students pause entirely, others use the break for intensive work because there's finally time. Tell us which and we'll plan around it.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q"><span>Do you guarantee results?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-in">
+            <p>No, and we'd be suspicious of anyone who did. What happens between lessons matters as much as what happens in them, and we don't control that half.</p>
+            <p>What we will do is tell you honestly and early whether a target looks realistic in the time you have — including when the answer is that it doesn't.</p>
+          </div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="container"><div class="cta-content">
+  <h2>Something we haven't covered?</h2>
+  <p>Ask directly — it's quicker than guessing, and you'll get an answer from the person who'd be teaching you.</p>
+  <div class="cta-btns">
+    <a href="contact.html" class="btn btn-primary btn-lg">Book your free lesson →</a>
+    <a href="about.html" class="btn btn-outline btn-lg">Ask a question</a>
+  </div>
+  <div class="fine">Usually answered the same day on WhatsApp.</div>
+</div></div></section>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#f59e0b"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#2d5085"/></svg><span>Apricus</span></a>
+      <p>Online education platform offering personalized one-to-one lessons in languages, exam preparation, business English, mathematics, and programming.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/apricus_service" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="https://www.facebook.com/apricuservice/" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/37128491663" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>School</h4><ul><li><a href="about.html">About</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="team.html">Team</a></li><li><a href="career.html">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/37128491663">WhatsApp</a></li></ul></div>
+    <div class="footer-col"><h4>Get in touch</h4><ul><li>+371 28491663</li><li>apricus.edu.service@gmail.com</li><li>Riga, Latvia</li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Apricus Online School. All rights reserved.</div><div>Ad astra per aspera</div></div>
+</div></footer>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+const cats=document.querySelectorAll('.faq-cat'),links=document.querySelectorAll('.cat-link');
+window.addEventListener('scroll',()=>{
+  let cur='';
+  cats.forEach(c=>{if(window.pageYOffset>=c.offsetTop-200)cur=c.id});
+  links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+cur));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programmes &amp; Pricing — Apricus Online School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#1e3a5f;--navy-dark:#142943;--navy-light:#2d5085;
+--amber:#d97706;--amber-dark:#b45309;--amber-light:#f59e0b;
+--white:#fff;--warm-50:#faf7f2;--warm-100:#f3ede4;
+--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;
+--bg-alt:var(--warm-50);--text:var(--gray-900);--text-muted:var(--gray-500);--text-body:var(--gray-700);
+--border:#e6e1d9;
+--font-sans:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+--max-width:1200px;--radius:8px;--radius-lg:16px;
+--shadow:0 4px 12px rgba(15,23,42,.06);--shadow-lg:0 12px 32px rgba(15,23,42,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-sans);background:var(--white);color:var(--text);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--navy)}
+h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.lead{font-size:1.125rem;color:var(--text-body);line-height:1.7}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-header{text-align:center;max-width:720px;margin:0 auto 3rem}
+.section-header p{font-size:1.0625rem;color:var(--text-body);margin-top:1rem}
+
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:1rem 0}
+.nav-container{max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.9375rem;font-weight:500;color:var(--text-body);position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--amber);border-radius:1px}
+.nav-cta{background:var(--amber)!important;color:#fff!important;padding:.625rem 1.25rem;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--amber-dark)!important}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.75rem;font-size:.9375rem;font-weight:600;border:2px solid transparent;border-radius:var(--radius);cursor:pointer;transition:all .2s;white-space:nowrap;font-family:inherit}
+.btn-primary{background:var(--amber);color:#fff;border-color:var(--amber)}
+.btn-primary:hover{background:var(--amber-dark);border-color:var(--amber-dark);transform:translateY(-1px);box-shadow:var(--shadow-lg)}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy);border-color:#fff}
+.btn-light:hover{background:var(--warm-100);border-color:var(--warm-100)}
+.btn-lg{padding:1.0625rem 2rem;font-size:1rem}
+.btn-full{width:100%}
+
+.page-header{background:var(--navy);color:#fff;padding:5rem 0 4rem;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.page-header .container{position:relative;z-index:2}
+.page-header h1{color:#fff;margin-bottom:1rem}
+.page-header .lead{color:rgba(255,255,255,.85);max-width:720px}
+.page-header .eyebrow{color:var(--amber-light)}
+.breadcrumb{font-size:.875rem;color:rgba(255,255,255,.7);margin-bottom:1rem}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+.header-cta{margin-top:2rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.header-note{font-size:.875rem;color:rgba(255,255,255,.6)}
+
+/* PROGRAMME CARDS */
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.prog-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:1.875rem;display:flex;flex-direction:column;gap:.75rem;transition:all .25s;position:relative}
+.prog-card:hover{border-color:var(--navy);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.prog-card:hover .link{gap:.625rem;color:var(--amber)}
+.prog-card.hl{background:var(--navy);border-color:var(--navy)}
+.prog-card.hl:hover{border-color:var(--amber)}
+.prog-card.hl h3{color:#fff}
+.prog-card.hl p{color:rgba(255,255,255,.82)}
+.prog-card.hl .lvl,.prog-card.hl .link{color:var(--amber-light)}
+.prog-card.hl .price{color:#fff}
+.prog-card.hl .price small{color:rgba(255,255,255,.6)}
+.prog-card.hl .foot{border-top-color:rgba(255,255,255,.15)}
+.badge-new{position:absolute;top:1.25rem;right:1.25rem;background:var(--amber);color:#fff;font-size:.625rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:100px}
+.lvl{font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.prog-card h3{font-size:1.3125rem}
+.prog-card p{font-size:.9375rem;color:var(--text-body);line-height:1.6;flex:1}
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;border-top:1px solid var(--border);gap:1rem;margin-top:.25rem}
+.price{font-size:1.1875rem;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.price small{font-size:.75rem;font-weight:500;color:var(--text-muted)}
+.link{font-size:.875rem;font-weight:600;color:var(--navy);display:inline-flex;align-items:center;gap:.375rem;transition:all .2s}
+
+/* FREE LESSON */
+.trial{background:var(--navy);color:#fff;padding:5rem 0;position:relative;overflow:hidden}
+.trial::before{content:'';position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(245,158,11,.16),transparent 60%)}
+.trial .container{position:relative;z-index:2}
+.trial .section-header h2{color:#fff}
+.trial .section-header p{color:rgba(255,255,255,.82)}
+.trial .eyebrow{color:var(--amber-light)}
+.trial-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+.tstep{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius-lg);padding:2rem;position:relative}
+.tnum{width:36px;height:36px;background:var(--amber);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9375rem;margin-bottom:1.25rem}
+.tstep h3{color:#fff;font-size:1.125rem;margin-bottom:.5rem}
+.tstep p{color:rgba(255,255,255,.8);font-size:.9375rem;line-height:1.6}
+.trial-foot{text-align:center;margin-top:2.5rem}
+.trial-foot .fine{font-size:.875rem;color:rgba(255,255,255,.6);margin-top:1rem}
+
+/* INCLUDED */
+.incl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.incl{text-align:center}
+.incl-icon{width:52px;height:52px;margin:0 auto 1rem;background:rgba(217,119,6,.1);color:var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.incl h4{font-size:1rem;margin-bottom:.375rem}
+.incl p{font-size:.875rem;color:var(--text-body);line-height:1.6}
+
+/* PLANS */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.plan{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:2rem 1.75rem;display:flex;flex-direction:column;transition:all .25s;position:relative}
+.plan:hover{border-color:var(--navy);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.plan.hl{background:var(--navy);border-color:var(--navy)}
+.plan.hl h3{color:#fff}
+.plan.hl .plan-for{color:rgba(255,255,255,.75)}
+.plan.hl .amount{color:#fff}
+.plan.hl .unit{color:rgba(255,255,255,.6);border-bottom-color:rgba(255,255,255,.15)}
+.plan.hl .cat{color:var(--amber-light)}
+.plan.hl .plan-inc li{color:rgba(255,255,255,.85)}
+.plan.hl .plan-inc li::before{background:var(--amber-light)}
+.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--amber);color:#fff;padding:5px 14px;border-radius:100px;font-size:.6875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.cat{font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:.625rem}
+.plan h3{font-size:1.25rem;margin-bottom:.5rem}
+.plan-for{font-size:.875rem;color:var(--text-muted);line-height:1.55;margin-bottom:1.5rem;min-height:2.6rem}
+.amount{font-size:2.5rem;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1}
+.unit{font-size:.8125rem;color:var(--text-muted);margin-top:.375rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border)}
+.plan-inc{list-style:none;margin:1.25rem 0;flex:1}
+.plan-inc li{padding:.5rem 0;font-size:.875rem;line-height:1.55;color:var(--text-body);display:grid;grid-template-columns:20px 1fr;gap:.5rem;align-items:start}
+.plan-inc li::before{content:'';width:16px;height:16px;background:var(--amber);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") no-repeat center/contain;margin-top:3px}
+
+/* PICKER */
+.picker{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+.pick{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:2rem}
+.pick .q{font-size:1.0625rem;font-weight:600;color:var(--navy);line-height:1.45;margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+.pick .a{font-size:.9375rem;color:var(--text-body);line-height:1.65}
+.pick .a strong{color:var(--amber-dark)}
+
+/* TERMS */
+.terms{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;max-width:1000px;margin:0 auto}
+.term{display:flex;gap:1.25rem;align-items:flex-start;padding:1.5rem;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg)}
+.term-icon{width:44px;height:44px;flex-shrink:0;background:rgba(217,119,6,.1);color:var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.term h4{font-size:1rem;margin-bottom:.375rem}
+.term p{font-size:.9375rem;color:var(--text-body);line-height:1.6}
+
+.cta{background:linear-gradient(135deg,var(--navy),var(--navy-dark));color:#fff;padding:5rem 0;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;top:-50%;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(217,119,6,.15),transparent 60%)}
+.cta-content{position:relative;z-index:2;max-width:700px;margin:0 auto}
+.cta h2{color:#fff;margin-bottom:1rem}
+.cta p{font-size:1.125rem;color:rgba(255,255,255,.85);margin-bottom:2rem}
+.cta .fine{font-size:.875rem;color:rgba(255,255,255,.55);margin-top:1.25rem}
+
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo{color:#fff;margin-bottom:1rem}
+.footer-brand p{font-size:.9375rem;line-height:1.7;max-width:360px}
+.footer-col h4{color:#fff;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.625rem}
+.footer-col a{font-size:.9375rem}
+.footer-col a:hover{color:var(--amber-light)}
+.footer-bottom{padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.875rem;color:rgba(255,255,255,.5)}
+
+@media(max-width:968px){
+.prog-grid{grid-template-columns:repeat(2,1fr)}
+.plans{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.incl-grid{grid-template-columns:repeat(2,1fr);gap:2.5rem}
+.trial-steps,.picker,.terms{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+.section{padding:3.5rem 0}
+.prog-grid,.plans,.incl-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:.5rem;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-container">
+  <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#d97706" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#d97706"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#1e3a5f"/></svg><span>Apricus</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="programmes.html" class="active">Programmes</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="#trial" class="nav-cta">Free first lesson</a></li>
+  </ul>
+</div></nav>
+
+<header class="page-header"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Programmes</div>
+  <span class="eyebrow">Nine programmes · Free first lesson</span>
+  <h1>Start with a free lesson. Decide after.</h1>
+  <p class="lead">A full hour, one-to-one, with a real plan at the end of it — and no card details asked for. If it isn't right, you've lost an hour and learned something. If it is, you'll know exactly what you're buying.</p>
+  <div class="header-cta">
+    <a href="#trial" class="btn btn-primary btn-lg">Book your free lesson →</a>
+    <span class="header-note">No payment. No commitment.</span>
+  </div>
+</div></header>
+
+<!-- PROGRAMMES -->
+<section class="section"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">What we teach</span>
+    <h2>Nine programmes, one standard</h2>
+    <p>Every one is one-to-one and online, built around your level and your deadline rather than a fixed syllabus.</p>
+  </div>
+
+  <div class="prog-grid">
+
+    <a href="contact.html" class="prog-card hl">
+      <span class="lvl">A1 — C2 · Most requested</span>
+      <h3>English</h3>
+      <p>School support, IELTS and TOEFL preparation, conversational fluency, and the optional Speaking Club.</p>
+      <div class="foot"><span class="price">€20 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">B1+ · Professional</span>
+      <h3>Business English</h3>
+      <p>Built from your real documents and real meetings — presentations, negotiations, and the email you rewrite four times.</p>
+      <div class="foot"><span class="price">€259 <small>/ month</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="badge-new">New</span>
+      <span class="lvl">Complete beginners</span>
+      <h3>Programming &amp; IT</h3>
+      <p>Python and web basics from zero. You'll build something small that actually runs in the first few lessons — no month of theory first.</p>
+      <div class="foot"><span class="price">€30 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">All levels</span>
+      <h3>Latvian</h3>
+      <p>School curriculum support, and practical Latvian for residence, work, and daily life.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">Beginner — Advanced</span>
+      <h3>Russian</h3>
+      <p>From the alphabet to fluency. Cases introduced as you need them, not as a table to memorise.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">A1 — B2</span>
+      <h3>Spanish</h3>
+      <p>You'll be speaking in the first lesson, badly, and that's the point. Grammar arrives when you need it.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">A1 — B2</span>
+      <h3>German</h3>
+      <p>Cases and word order tackled head-on rather than postponed. They're the whole difficulty — delaying doesn't help.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">Beginner — Intermediate</span>
+      <h3>Portuguese</h3>
+      <p>All four skills, with extra time given to the pronunciation that puts most people off early.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+    <a href="contact.html" class="prog-card">
+      <span class="lvl">School level</span>
+      <h3>Mathematics</h3>
+      <p>Most difficulty at fourteen turns out to be an unfixed gap from eleven. We look for it before anything else.</p>
+      <div class="foot"><span class="price">€25 <small>from</small></span><span class="link">Details →</span></div>
+    </a>
+
+  </div>
+</div></section>
+
+<!-- FREE LESSON -->
+<section class="trial" id="trial"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">Your first lesson</span>
+    <h2>It's free, and it's a real lesson</h2>
+    <p>Not a sales call with a teacher's face on it. A full hour of actual teaching, which happens to also tell us both whether this is going to work.</p>
+  </div>
+
+  <div class="trial-steps">
+    <div class="tstep">
+      <div class="tnum">1</div>
+      <h3>We find out where you are</h3>
+      <p>Fifteen minutes of conversation and a couple of tasks. Not a test — you can't fail it, and there's nothing to revise for.</p>
+    </div>
+    <div class="tstep">
+      <div class="tnum">2</div>
+      <h3>We teach you something</h3>
+      <p>The rest of the hour is a real lesson on whatever came up. You'll leave knowing something you didn't know when you arrived.</p>
+    </div>
+    <div class="tstep">
+      <div class="tnum">3</div>
+      <h3>You get a written plan</h3>
+      <p>A target, a rough timeline, and what it would cost — sent afterwards. Then you decide, with no follow-up calls from us.</p>
+    </div>
+  </div>
+
+  <div class="trial-foot">
+    <a href="contact.html" class="btn btn-primary btn-lg">Book your free lesson →</a>
+    <div class="fine">No card details. No auto-enrolment. One message to book.</div>
+  </div>
+</div></section>
+
+<!-- INCLUDED -->
+<section class="section"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">In every programme</span>
+    <h2>Four things that don't change</h2>
+    <p>Whichever subject you pick, this part is identical — which is why it's here once rather than nine times above.</p>
+  </div>
+  <div class="incl-grid">
+    <div class="incl">
+      <div class="incl-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <h4>One-to-one, online</h4>
+      <p>Every lesson is yours alone. The Speaking Club is the single deliberate exception.</p>
+    </div>
+    <div class="incl">
+      <div class="incl-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+      <h4>A written plan first</h4>
+      <p>Target and timeline agreed before you pay anything at all.</p>
+    </div>
+    <div class="incl">
+      <div class="incl-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <h4>Reachable between lessons</h4>
+      <p>Message your teacher on WhatsApp when something isn't clear. No ticket system.</p>
+    </div>
+    <div class="incl">
+      <div class="incl-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+      <h4>No lock-in</h4>
+      <p>No contracts, no auto-renewal. You continue because it's working.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- PLANS -->
+<section class="section section-alt"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">After the free lesson</span>
+    <h2>Four ways to carry on</h2>
+    <p>Most subjects can be taken more than one way. Which fits usually depends on your deadline rather than your subject.</p>
+  </div>
+
+  <div class="plans">
+
+    <div class="plan">
+      <div class="cat">One-time</div>
+      <h3>One-Hour Teacher</h3>
+      <p class="plan-for">For a single problem that needs solving now, or an occasional top-up.</p>
+      <div class="amount">€25</div>
+      <div class="unit">per lesson · any subject</div>
+      <ul class="plan-inc">
+        <li><div>60 minutes, one-to-one</div></li>
+        <li><div>Any subject we teach</div></li>
+        <li><div>Book one at a time, no plan needed</div></li>
+      </ul>
+      <a href="about.html" class="btn btn-outline btn-full">Book a lesson</a>
+    </div>
+
+    <div class="plan hl">
+      <span class="badge">Most chosen</span>
+      <div class="cat">Monthly · Exam prep</div>
+      <h3>English for Exams</h3>
+      <p class="plan-for">For IELTS or TOEFL candidates with a test date already booked.</p>
+      <div class="amount">€209.99</div>
+      <div class="unit">per month · works out at €20 a lesson</div>
+      <ul class="plan-inc">
+        <li><div>11 individual lessons</div></li>
+        <li><div>4 one-to-one consultations</div></li>
+        <li><div>2 full mock exams with written feedback</div></li>
+        <li><div>All four sections covered</div></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary btn-full">Start exam prep</a>
+    </div>
+
+    <div class="plan">
+      <div class="cat">Monthly · Professional</div>
+      <h3>Business English</h3>
+      <p class="plan-for">For professionals who need English at work, not on a certificate.</p>
+      <div class="amount">€259.99</div>
+      <div class="unit">per month</div>
+      <ul class="plan-inc">
+        <li><div>Weekly one-to-one lessons</div></li>
+        <li><div>Built from your real documents</div></li>
+        <li><div>Presentation and meeting practice</div></li>
+        <li><div>Written English reviewed each week</div></li>
+      </ul>
+      <a href="about.html" class="btn btn-outline btn-full">Enrol</a>
+    </div>
+
+    <div class="plan">
+      <div class="cat">Per semester</div>
+      <h3>Semester Assistant</h3>
+      <p class="plan-for">For school students who need support across subjects, all term.</p>
+      <div class="amount">€259.99</div>
+      <div class="unit">per semester</div>
+      <ul class="plan-inc">
+        <li><div>Support across school subjects</div></li>
+        <li><div>Homework, coursework and exams</div></li>
+        <li><div>Progress reviewed through the term</div></li>
+        <li><div>One tutor who knows the whole picture</div></li>
+      </ul>
+      <a href="about.html" class="btn btn-outline btn-full">Enrol for the term</a>
+    </div>
+
+  </div>
+</div></section>
+
+<!-- PICKER -->
+<section class="section"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">Which one</span>
+    <h2>Three questions that usually settle it</h2>
+  </div>
+  <div class="picker">
+    <div class="pick">
+      <div class="q">Do you have a fixed deadline?</div>
+      <div class="a">An exam date, a job start, a visa appointment — take a <strong>monthly plan</strong>. The pace and the mock exams are built by working backwards from a date.</div>
+    </div>
+    <div class="pick">
+      <div class="q">Is it for a school student?</div>
+      <div class="a">If the need spans several subjects and the whole term, <strong>Semester Assistant</strong> costs less than buying lessons individually and keeps one tutor across everything.</div>
+    </div>
+    <div class="pick">
+      <div class="q">Still undecided after the free lesson?</div>
+      <div class="a">Take <strong>One-Hour Teacher</strong> and buy a second lesson. There's no plan to commit to and nothing renews on its own.</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- TERMS -->
+<section class="section section-alt"><div class="container">
+  <div class="section-header">
+    <span class="eyebrow">The small print, unhidden</span>
+    <h2>How payment actually works</h2>
+  </div>
+  <div class="terms">
+    <div class="term">
+      <div class="term-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+      <div><h4>Bank transfer, with an invoice</h4><p>Swedbank and other EU banks, or international transfer. A proper invoice every time — addressed to you, a parent, or your employer.</p></div>
+    </div>
+    <div class="term">
+      <div class="term-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+      <div><h4>No auto-renewal</h4><p>Monthly plans are paid at the start of each month and stop when you stop. Nothing renews silently, and there's no contract to exit.</p></div>
+    </div>
+    <div class="term">
+      <div class="term-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div><h4>12 hours to reschedule</h4><p>Give us half a day's notice and the lesson moves to another slot at no cost. We'd rather you came prepared than came on time.</p></div>
+    </div>
+    <div class="term">
+      <div class="term-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div><h4>Siblings and referrals</h4><p>10% off when two siblings study at the same time. Refer someone who books, and you both get a free lesson.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="container"><div class="cta-content">
+  <h2>One free hour. Then you'll know.</h2>
+  <p>Ten years of teaching says the same thing every time: people can't tell from a website whether a tutor is right for them. So don't try. Take the lesson and find out.</p>
+  <a href="contact.html" class="btn btn-primary btn-lg">Book your free lesson →</a>
+  <div class="fine">No payment details. No follow-up calls. One message to book.</div>
+</div></div></section>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><svg width="34" height="34" viewBox="0 0 200 200" fill="none"><path d="M20.1 129.1 A85 85 0 1 1 179.9 129.1" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="104" r="38" fill="#f59e0b"/><path d="M6 168 L46 104 L84 140 L128 84 L170 140 L194 168 Z" fill="#2d5085"/></svg><span>Apricus</span></a>
+      <p>Online education platform offering personalized one-to-one lessons in languages, exam preparation, business English, mathematics, and programming.</p>
+    </div>
+    <div class="footer-col"><h4>School</h4><ul><li><a href="about.html">About</a></li><li><a href="programmes.html">Programmes</a></li><li><a href="team.html">Team</a></li><li><a href="career.html">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/37128491663">WhatsApp</a></li></ul></div>
+    <div class="footer-col"><h4>Get in touch</h4><ul><li>+371 28491663</li><li>apricus.edu.service@gmail.com</li><li>Riga, Latvia</li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Apricus Online School. All rights reserved.</div><div>Ad astra per aspera</div></div>
+</div></footer>
+
+</body>
+</html>
